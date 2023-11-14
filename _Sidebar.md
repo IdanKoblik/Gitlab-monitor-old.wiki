@@ -1,1 +1,1 @@
-test
+📻 Self-hosting
