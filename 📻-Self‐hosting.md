@@ -1,4 +1,4 @@
-## 📂 Guide
+# 📂 Guide
 
 > Follow these steps to run the bot locally.
 >
