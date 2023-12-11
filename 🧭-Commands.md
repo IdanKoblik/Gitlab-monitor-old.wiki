@@ -5,7 +5,7 @@
 
 * `help`—This command will provide you information about the bot.
 
-# 📓 Webhook commands
+## 📓 Webhook commands
 
 * `webhook-init`-This command allows you to get notifications on gitlab webhook events.
 * `remove-webhook-projects`-This command allows you to disconnect a project from a channel.
@@ -17,7 +17,7 @@
 * `notify`—This command allows you to get mentioned every time that a pipeline fails.
 * `remove-notify`—This command allows you to disable the notify command.
 
-# 📝 Issuer
+## 📝 Issuer
 
 * `issuer-init`-This command allows you to enable the feature of creating issues via a slash command.
 * `issuer-remove-project`-This command allows you to disconnect a project from the bot.
