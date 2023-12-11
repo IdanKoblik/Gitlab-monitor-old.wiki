@@ -1,8 +1,5 @@
-#  🧭 Commands
-
 > Every command powered by a slash command.
 >
-{style="note"}
 
 ## 📚 General commands
 
@@ -30,11 +27,9 @@
 
 > To create an issue via a simple slash command write the following command.
 > 
-{style="note"}
 
 > Keep in mind that the public version of the bot only supports gitlab.com.<br> So if you want to create an issue via the bot on self-hosted version of Gitlab, Self host the bot, so he would get access to your self-hosted version of Gitlab.
 >
-{style="warning"}
 
 [Here a tutorial for self-hosting the bot](Self-hosting.md)
 
