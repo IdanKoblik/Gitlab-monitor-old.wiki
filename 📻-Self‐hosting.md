@@ -34,15 +34,13 @@
 ```
 
 ## 📑 config.json
-> This file includes the general bot config include discordToken, websiteUrl and webhookUrl.
+> This file includes the general bot config include discordToken, webhookUrl and gitlabUrl.
 
 ```json
 {
-	"discord_token": "bot discord token",
-    "website_url": "https://idankoblik.github.io/gitlab-monitor/",
+    "discord_token": "bot discord token",
     "webhook_url": "your gitlab webhook url",
     "gitlab_url": "your gitlab url (format - gitlab.com)",
-    "bot_access_token": "self token"
 }
 ```
 
